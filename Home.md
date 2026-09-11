@@ -11,6 +11,7 @@ Gym Management System은 도장 운영에 필요한 회원, 수강권, 출석, �
 | [시작하기](Getting-Started) | 요구 사항, 설치, 실행과 상태 확인 |
 | [아키텍처](Architecture) | 시스템 구성과 모듈 경계 원칙 |
 | [제품 요구사항](Product-Requirements) | 1차 MVP 범위와 합의된 회원·회원권·결제·출석·알림 정책 |
+| [화면 구조와 업무 흐름](Navigation) | 관리자·직원 메뉴와 회원등록·출석·재등록 흐름 |
 | [업무 모듈](Modules) | 각 도메인의 책임과 협력 관계 |
 | [API 및 데이터 모델](API-and-Data) | API·DB 문서화 규칙과 현재 상태 |
 | [개발 가이드](Development) | 패키지 구성, 검증, 코드 변경 절차 |

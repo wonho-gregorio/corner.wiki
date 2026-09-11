@@ -2,6 +2,7 @@
 
 - [[홈|Home]]
 - [[제품 요구사항|Product-Requirements]]
+- [[화면 구조와 업무 흐름|Navigation]]
 - [[시작하기|Getting-Started]]
 - [[아키텍처|Architecture]]
 - [[업무 모듈|Modules]]
